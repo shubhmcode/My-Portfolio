@@ -13,6 +13,7 @@ import {
    SiGithubactions,
    SiGradle,
    SiJunit5,
+   SiFigma,
 } from "react-icons/si";
 import {
    Layers,
@@ -124,6 +125,7 @@ export const skillIconMap = {
    terminal: <Terminal className="text-teal-400" />,
    smartphone: <Smartphone className="text-purple-400" />,
    githubactions: <SiGithubactions className="text-sky-400" />,
+   figma: <SiFigma className="text-teal-400" />,
 
    // === PROJECTS ===
    notebook: <NotebookText className="text-sky-400" />,

@@ -4,8 +4,8 @@ export const CATEGORIES = [
    "Architecture",
    "Data",
    "Language",
-   "Networking",
-   "Testing",
+   // "Networking",
+   // "Testing",
    "Tools",
 ];
 
@@ -65,24 +65,23 @@ export const SKILLS = [
       ],
    },
 
-//    {
-//       id: "activities-lifecycle",
-//       name: "Activities & Lifecycle",
-//       icon: "layers",
-//       category: "Android",
-//       proficiency: 68,
-//       description:
-//          "Understanding Android activity lifecycles to build predictable screens and handle common app state changes.",
-//       knowledge: [
-//          "Activity lifecycle callbacks",
-//          "Activity states & transitions",
-//          "Configuration changes",
-//          "Basic state restoration",
-//       ],
-//       documentation: { label: "View Documentation", url: "" },
-//       projects: [],
-//    },
-
+   //    {
+   //       id: "activities-lifecycle",
+   //       name: "Activities & Lifecycle",
+   //       icon: "layers",
+   //       category: "Android",
+   //       proficiency: 68,
+   //       description:
+   //          "Understanding Android activity lifecycles to build predictable screens and handle common app state changes.",
+   //       knowledge: [
+   //          "Activity lifecycle callbacks",
+   //          "Activity states & transitions",
+   //          "Configuration changes",
+   //          "Basic state restoration",
+   //       ],
+   //       documentation: { label: "View Documentation", url: "" },
+   //       projects: [],
+   //    },
 
    // {
    //    id: "intents",
@@ -102,7 +101,6 @@ export const SKILLS = [
    //    projects: [],
    // },
 
-
    // {
    //    id: "navigation",
    //    name: "Navigation",
@@ -121,25 +119,23 @@ export const SKILLS = [
    //    projects: [],
    // },
 
-
-   {
-      id: "coroutines",
-      name: "Coroutines",
-      icon: "refresh",
-      category: "Android",
-      proficiency: 85,
-      description:
-         "Using Kotlin Coroutines to perform asynchronous work without blocking the Android main thread.",
-      knowledge: [
-         "Suspend functions",
-         "Coroutine scopes",
-         "Dispatchers",
-         "Basic structured concurrency",
-      ],
-      documentation: { label: "View Documentation", url: "" },
-      projects: [],
-   },
-
+   //    {
+   //       id: "coroutines",
+   //       name: "Coroutines",
+   //       icon: "refresh",
+   //       category: "Android",
+   //       proficiency: 85,
+   //       description:
+   //          "Using Kotlin Coroutines to perform asynchronous work without blocking the Android main thread.",
+   //       knowledge: [
+   //          "Suspend functions",
+   //          "Coroutine scopes",
+   //          "Dispatchers",
+   //          "Basic structured concurrency",
+   //       ],
+   //       documentation: { label: "View Documentation", url: "" },
+   //       projects: [],
+   //    },
 
    // {
    //    id: "flow",
@@ -158,7 +154,6 @@ export const SKILLS = [
    //    documentation: { label: "View Documentation", url: "" },
    //    projects: [],
    // },
-
 
    // {
    //    id: "material3",
@@ -179,6 +174,7 @@ export const SKILLS = [
    // },
 
    // ================= ARCHITECTURE =================
+
    {
       id: "mvvm",
       name: "MVVM",
@@ -229,7 +225,6 @@ export const SKILLS = [
       ],
    },
 
-
    // {
    //    id: "state-management",
    //    name: "State Management",
@@ -260,7 +255,6 @@ export const SKILLS = [
    //       },
    //    ],
    // },
-
 
    // {
    //    id: "state-hoisting",
@@ -293,7 +287,6 @@ export const SKILLS = [
    //    ],
    // },
 
-
    // {
    //    id: "dependency-injection",
    //    name: "Dependency Injection",
@@ -311,7 +304,6 @@ export const SKILLS = [
    //    documentation: { label: "View Documentation", url: "" },
    //    projects: [],
    // },
-
 
    // {
    //    id: "hilt",
@@ -331,31 +323,30 @@ export const SKILLS = [
    //    projects: [],
    // },
 
-   
-   {
-      id: "repository-pattern",
-      name: "Repository Pattern",
-      icon: "archive",
-      category: "Architecture",
-      proficiency: 92,
-      description:
-         "Designing a clean data layer that coordinates data sources and exposes consistent data access to the application.",
-      knowledge: [
-         "Single source of truth",
-         "Local & remote data sources",
-         "Caching & synchronization",
-         "Testable data layer",
-      ],
-      documentation: { label: "View Documentation", url: "" },
-      projects: [
-         {
-            id: "nodebook",
-            name: "NodeBook",
-            icon: "notebook",
-            link: "#nodebook",
-         },
-      ],
-   },
+   //    {
+   //       id: "repository-pattern",
+   //       name: "Repository Pattern",
+   //       icon: "archive",
+   //       category: "Architecture",
+   //       proficiency: 92,
+   //       description:
+   //          "Designing a clean data layer that coordinates data sources and exposes consistent data access to the application.",
+   //       knowledge: [
+   //          "Single source of truth",
+   //          "Local & remote data sources",
+   //          "Caching & synchronization",
+   //          "Testable data layer",
+   //       ],
+   //       documentation: { label: "View Documentation", url: "" },
+   //       projects: [
+   //          {
+   //             id: "nodebook",
+   //             name: "NodeBook",
+   //             icon: "notebook",
+   //             link: "#nodebook",
+   //          },
+   //       ],
+   //    },
 
    // ================= DATA =================
    {
@@ -382,23 +373,25 @@ export const SKILLS = [
          },
       ],
    },
-   {
-      id: "sqlite",
-      name: "SQLite",
-      icon: "sqlite",
-      category: "Data",
-      proficiency: 82,
-      description:
-         "Working with relational data in SQLite through schema design, efficient queries, indexing, and transaction management.",
-      knowledge: [
-         "Schema design",
-         "SQL queries & joins",
-         "Indexing & query optimization",
-         "Transactions",
-      ],
-      documentation: { label: "View Documentation", url: "" },
-      projects: [],
-   },
+
+   //    {
+   //       id: "sqlite",
+   //       name: "SQLite",
+   //       icon: "sqlite",
+   //       category: "Data",
+   //       proficiency: 82,
+   //       description:
+   //          "Working with relational data in SQLite through schema design, efficient queries, indexing, and transaction management.",
+   //       knowledge: [
+   //          "Schema design",
+   //          "SQL queries & joins",
+   //          "Indexing & query optimization",
+   //          "Transactions",
+   //       ],
+   //       documentation: { label: "View Documentation", url: "" },
+   //       projects: [],
+   //    },
+
    /*
    {
       id: "firebase",
@@ -544,6 +537,7 @@ export const SKILLS = [
 
    // ================= NETWORKING =================
 
+   /*
    {
       id: "rest-apis",
       name: "REST APIs",
@@ -561,6 +555,7 @@ export const SKILLS = [
       documentation: { label: "View Documentation", url: "" },
       projects: [],
    },
+   */
 
    /*
    {
@@ -582,6 +577,7 @@ export const SKILLS = [
    },
    */
 
+   /*
    {
       id: "json",
       name: "JSON",
@@ -599,6 +595,7 @@ export const SKILLS = [
       documentation: { label: "View Documentation", url: "" },
       projects: [],
    },
+   */
 
    /*
    {
@@ -642,6 +639,7 @@ export const SKILLS = [
 
    // ================= TESTING =================
 
+   /*
    {
       id: "junit",
       name: "JUnit",
@@ -659,6 +657,7 @@ export const SKILLS = [
       documentation: { label: "View Documentation", url: "" },
       projects: [],
    },
+   */
 
    /*
    {
@@ -764,6 +763,7 @@ export const SKILLS = [
          },
       ],
    },
+
    {
       id: "github",
       name: "GitHub",
@@ -777,6 +777,32 @@ export const SKILLS = [
          "Pull requests",
          "Issues & project management",
          "Code review workflow",
+      ],
+      documentation: { label: "View Documentation", url: "" },
+      projects: [
+         {
+            id: "nodebook",
+            name: "NodeBook",
+            icon: "notebook",
+            link: "#nodebook",
+         },
+      ],
+   },
+
+   {
+      id: "figma",
+      name: "Figma",
+      icon: "figma",
+      category: "Tools",
+      proficiency: 80,
+      description:
+         "Using Figma to create app and website wireframes, visualize screen layouts, and plan user flows before implementation. It helps me better understand the structure and functionality of each screen during development.",
+      knowledge: [
+         "App & website wireframing",
+         "Screen layout visualization",
+         "User flow planning",
+         "Basic prototyping",
+         "Design-to-development understanding",
       ],
       documentation: { label: "View Documentation", url: "" },
       projects: [
@@ -829,7 +855,7 @@ export const SKILLS = [
    },
    */
 
-
+   /*
    {
       id: "android-emulator",
       name: "Android Emulator",
@@ -847,6 +873,7 @@ export const SKILLS = [
       documentation: { label: "View Documentation", url: "" },
       projects: [],
    },
+   */
 
    /*
    {
@@ -867,7 +894,6 @@ export const SKILLS = [
       projects: [],
    },
    */
-  
 ];
 
 // ================= UTILS =================

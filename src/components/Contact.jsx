@@ -104,7 +104,7 @@ function Contact() {
                                     type="email"
                                     value={form.email}
                                     onChange={handleChange}
-                                    placeholder="you@example.com"
+                                    placeholder="you@gmail.com"
                                     className={`w-full px-4 py-3 rounded-xl border bg-white/5 text-theme-primary placeholder:text-theme-muted focus:outline-none transition-colors ${errors.email ? 'border-pink-500/70 focus:border-pink-500/70' : 'border-theme focus:border-purple-400/60'
                                         }`}
                                 />
@@ -152,7 +152,9 @@ function Contact() {
                     <div className="project-card rounded-2xl bg-glass backdrop-blur-xl p-6 sm:p-7 flex flex-col">
                         <h3 className="text-xl font-bold text-theme-primary mb-3">Let's Connect</h3>
                         <p className="text-sm text-theme-secondary leading-relaxed mb-6">
-                            Feel free to reach out through the form or connect with me on social media. I respond within 24 hours.
+                            I'm actively exploring opportunities to grow as an Android Developer and would love to connect with recruiters, hiring teams, and fellow professionals.
+                            <br /> 
+                            If you have an opportunity or simply wish to connect, please feel free to reach out. I'd be happy to hear from you! ❤️
                         </p>
 
                         <div className="flex flex-col gap-4 mb-6">

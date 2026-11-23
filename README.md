@@ -84,4 +84,4 @@ Every major section pulls its content from a dedicated file in `src/data/` — a
 
 ---
 
-<p align="center">Built with React, Tailwind, and a lot of iteration. ☕</p>
+<p align="center">Built with Love and Lots of Coffee ☕,</p>

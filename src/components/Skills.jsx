@@ -227,7 +227,7 @@ function Skills() {
                      type="text"
                      value={query}
                      onChange={(e) => setQuery(e.target.value)}
-                     placeholder="Search skills... (press /)"
+                     placeholder="Search skills..."
                      className="w-full pl-11 pr-4 py-3 rounded-full border border-theme bg-glass backdrop-blur-xl
               text-theme-primary placeholder:text-theme-muted focus:outline-none focus:border-purple-400/60"
                   />
